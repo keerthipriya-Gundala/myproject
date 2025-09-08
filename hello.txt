@@ -1,0 +1,2 @@
+DevOps=development team+operation team
+it was used to work together,instead of silos
